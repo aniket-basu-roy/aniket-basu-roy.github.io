@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-11-16 Mon 13:01 -->
+<!-- 2026-11-27 Fri 13:09 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>CS G526 Advanced Algorithms and Complexity</title>
@@ -20,67 +20,73 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org242c7ab">When and Where</a>
+<li><a href="#orgfbed599">When and Where</a>
 <ul>
-<li><a href="#org0b0afe2">Lectures</a></li>
-<li><a href="#orgc3f2eb4">Exams</a></li>
-<li><a href="#org4e16169">Google Calendar</a></li>
+<li><a href="#org7d49756">Lectures</a></li>
+<li><a href="#orgd9189ef">Exams</a></li>
+<li><a href="#orgfd4e18b">Google Calendar</a></li>
 </ul>
 </li>
-<li><a href="#orgbd22f3d">People</a></li>
-<li><a href="#org518185a">Zulip Chat</a></li>
-<li><a href="#org70730ba">Course Webpage</a></li>
-<li><a href="#org305e696">References</a></li>
-<li><a href="#orgebd6d12">A Tentative List of Topics</a>
+<li><a href="#orgfda23fd">People</a></li>
+<li><a href="#org5580d79">Zulip Chat</a></li>
+<li><a href="#org5358479">Course Webpage</a></li>
+<li><a href="#orgad0e82a">References</a></li>
+<li><a href="#org3295b41">A Tentative List of Topics</a>
 <ul>
-<li><a href="#org56e1ce7">Preliminaries</a></li>
-<li><a href="#orgeae171d">Algorithmic Paradigms</a></li>
-<li><a href="#orga47aaa2">Computational Complexity</a></li>
-<li><a href="#orgaf44fe5">Advanced Topics</a></li>
+<li><a href="#org9399c2f">Preliminaries</a></li>
+<li><a href="#org65d1118">Algorithmic Paradigms</a></li>
+<li><a href="#org734a359">Computational Complexity</a></li>
+<li><a href="#orgdcb5807">Advanced Topics</a></li>
 </ul>
 </li>
-<li><a href="#org0caa216">Evaluation and Grading Policy</a></li>
-<li><a href="#org7d98512">Continuous Evaluation Components</a></li>
-<li><a href="#orgcc0f674">Office Hours</a></li>
-<li><a href="#orgb0170a4">Handout</a></li>
-<li><a href="#org629a558">Lecture Schedule</a>
+<li><a href="#org0730d24">Evaluation and Grading Policy</a></li>
+<li><a href="#org9cb1020">Continuous Evaluation Components</a></li>
+<li><a href="#org7218540">Office Hours</a></li>
+<li><a href="#org1b53e5b">Handout</a></li>
+<li><a href="#org85cb470">Lecture Schedule</a>
 <ul>
 <li>
 <ul>
-<li><a href="#org227864e">Lecture 0 (03/08)</a></li>
-<li><a href="#org57d750c">Lecture 1 (05/08)</a></li>
-<li><a href="#orgabaa5e5">Lecture 2 (07/08)</a></li>
-<li><a href="#org83eba9a">Lecture 3 (10/08)</a></li>
-<li><a href="#orgb6829e6">Lecture 4 (12/08)</a></li>
-<li><a href="#orgbecc18f">Lecture 5 (14/08)</a></li>
-<li><a href="#org766ac32">Lecture 6 (17/08)</a></li>
-<li><a href="#orgc66a487">Lecture 7 (19/08)</a></li>
-<li><a href="#org2888c9b">Lecture 8 (21/08)</a></li>
-<li><a href="#orgeb32a6b">Lecture 9 (24/08)</a></li>
-<li><a href="#org9dddb94">Lecture 10 (31/08)</a></li>
-<li><a href="#orgd62fcb2">Lecture 11 (02/09)</a></li>
-<li><a href="#orgf90726f">Lecture 12 (07/09)</a></li>
-<li><a href="#orgbf7c54f">Lecture 13 (09/09)</a></li>
-<li><a href="#org7d04fcd">Lecture 14 (11/09)</a></li>
-<li><a href="#org071a62b">Lecture 15 (16/09)</a></li>
-<li><a href="#org9824978">Lecture 16 (18/09)</a></li>
-<li><a href="#org393d879">Lecture 17 (21/09)</a></li>
-<li><a href="#orgf91d9eb">Lecture 18 (23/09)</a></li>
-<li><a href="#orgb89b183">Lecture 19 (25/09)</a></li>
-<li><a href="#org4b6fc4a">Lecture 20 (28/09)</a></li>
-<li><a href="#orgbcd7a19">Lecture 21 (30/09)</a></li>
-<li><a href="#orgc014b7b">Lecture 22 (12/10)</a></li>
-<li><a href="#org94283cf">Lecture 23 (14/10)</a></li>
-<li><a href="#orgad18ae3">Lecture 24 (16/10)</a></li>
-<li><a href="#org92e292d">Lecture 25 (19/10)</a></li>
-<li><a href="#org5145930">Lecture 26 (21/10)</a></li>
-<li><a href="#org8238a5d">Lecture 27 (30/10)</a></li>
-<li><a href="#org96855e3">Lecture 28 (02/11)</a></li>
-<li><a href="#org69d62d2">Lecture 29 (04/11)</a></li>
-<li><a href="#org29d70d1">Lecture 30 (06/11)</a></li>
-<li><a href="#org4e4c09a">Lecture 31 (11/11)</a></li>
-<li><a href="#orgae8be97">Lecture 32 (13/11)</a></li>
-<li><a href="#org7a33267">Lecture 33 (16/11)</a></li>
+<li><a href="#orge24c863">Lecture 0 (03/08)</a></li>
+<li><a href="#org4ea4f4a">Lecture 1 (05/08)</a></li>
+<li><a href="#orgd99525f">Lecture 2 (07/08)</a></li>
+<li><a href="#org29beb9d">Lecture 3 (10/08)</a></li>
+<li><a href="#orgeaeb127">Lecture 4 (12/08)</a></li>
+<li><a href="#org5a70fd8">Lecture 5 (14/08)</a></li>
+<li><a href="#org8e6e705">Lecture 6 (17/08)</a></li>
+<li><a href="#org488c3d3">Lecture 7 (19/08)</a></li>
+<li><a href="#orgf48cef5">Lecture 8 (21/08)</a></li>
+<li><a href="#org093d4cf">Lecture 9 (24/08)</a></li>
+<li><a href="#orgc4aef31">Lecture 10 (31/08)</a></li>
+<li><a href="#org407590e">Lecture 11 (02/09)</a></li>
+<li><a href="#org6d32b2b">Lecture 12 (07/09)</a></li>
+<li><a href="#orgbbdb39a">Lecture 13 (09/09)</a></li>
+<li><a href="#org8379a45">Lecture 14 (11/09)</a></li>
+<li><a href="#org1cea720">Lecture 15 (16/09)</a></li>
+<li><a href="#org707fa53">Lecture 16 (18/09)</a></li>
+<li><a href="#org6938632">Lecture 17 (21/09)</a></li>
+<li><a href="#org44b5316">Lecture 18 (23/09)</a></li>
+<li><a href="#org4ee2489">Lecture 19 (25/09)</a></li>
+<li><a href="#org375db61">Lecture 20 (28/09)</a></li>
+<li><a href="#orged2fb20">Lecture 21 (30/09)</a></li>
+<li><a href="#org83294d3">Lecture 22 (12/10)</a></li>
+<li><a href="#orgec63002">Lecture 23 (14/10)</a></li>
+<li><a href="#orge98b9aa">Lecture 24 (16/10)</a></li>
+<li><a href="#orgfdad835">Lecture 25 (19/10)</a></li>
+<li><a href="#orga85d6d8">Lecture 26 (21/10)</a></li>
+<li><a href="#orge7b7120">Lecture 27 (30/10)</a></li>
+<li><a href="#orga2aba0b">Lecture 28 (02/11)</a></li>
+<li><a href="#org003e13b">Lecture 29 (04/11)</a></li>
+<li><a href="#org0b52784">Lecture 30 (06/11)</a></li>
+<li><a href="#org8f44af3">Lecture 31 (11/11)</a></li>
+<li><a href="#org411b6d3">Lecture 32 (13/11)</a></li>
+<li><a href="#orgf12621f">Lecture 33 (16/11)</a></li>
+<li><a href="#org2613572">Lecture 34 (18/11)</a></li>
+<li><a href="#org125b84f">Lecture 35 (20/11)</a></li>
+<li><a href="#org3470c9c">Lecture 36 (20/11)</a></li>
+<li><a href="#orgc69c1ba">Lecture 37 (23/11)</a></li>
+<li><a href="#orgb096dd6">Lecture 38 (25/11)</a></li>
+<li><a href="#orgf656e7b">Lecture 39 (27/11)</a></li>
 </ul>
 </li>
 </ul>
@@ -88,46 +94,46 @@
 </ul>
 </div>
 </div>
-<div id="outline-container-org242c7ab" class="outline-2">
-<h2 id="org242c7ab">When and Where</h2>
-<div class="outline-text-2" id="text-org242c7ab">
+<div id="outline-container-orgfbed599" class="outline-2">
+<h2 id="orgfbed599">When and Where</h2>
+<div class="outline-text-2" id="text-orgfbed599">
 </div>
-<div id="outline-container-org0b0afe2" class="outline-3">
-<h3 id="org0b0afe2">Lectures</h3>
-<div class="outline-text-3" id="text-org0b0afe2">
+<div id="outline-container-org7d49756" class="outline-3">
+<h3 id="org7d49756">Lectures</h3>
+<div class="outline-text-3" id="text-org7d49756">
 <ul class="org-ul">
 <li>Time: Mon Wed Fri 9:00 AM &ndash; 9:50 AM</li>
 <li>Place: D103</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgc3f2eb4" class="outline-3">
-<h3 id="orgc3f2eb4">Exams</h3>
-<div class="outline-text-3" id="text-orgc3f2eb4">
+<div id="outline-container-orgd9189ef" class="outline-3">
+<h3 id="orgd9189ef">Exams</h3>
+<div class="outline-text-3" id="text-orgd9189ef">
 <ul class="org-ul">
 <li>Midsem Exam: 07 October Wednesday, 9:30 AM &ndash; 11:00 AM</li>
 <li>Comprehensive Exam: 04 December Friday, 10:00 AM &ndash; 1:00 PM</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org4e16169" class="outline-3">
-<h3 id="org4e16169">Google Calendar</h3>
-<div class="outline-text-3" id="text-org4e16169">
+<div id="outline-container-orgfd4e18b" class="outline-3">
+<h3 id="orgfd4e18b">Google Calendar</h3>
+<div class="outline-text-3" id="text-orgfd4e18b">
 <p>
 Click <a href="https://calendar.google.com/calendar/u/1?cid=Y182NzhlNmJlMjFiYWUwMzRmODUzYmFlNmQ5NjcyMWM4YTJkNGFmM2NhZjA2Njc3NzNmODcyYzdhODFlOTU1NzI4QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20">here</a> to add the course calendar or scan the QR code below.
 </p>
 
 
-<div id="org3a45ae3" class="figure">
+<div id="org3188405" class="figure">
 <p><img src="img/google-calendar.png" alt="google-calendar.png" />
 </p>
 </div>
 </div>
 </div>
 </div>
-<div id="outline-container-orgbd22f3d" class="outline-2">
-<h2 id="orgbd22f3d">People</h2>
-<div class="outline-text-2" id="text-orgbd22f3d">
+<div id="outline-container-orgfda23fd" class="outline-2">
+<h2 id="orgfda23fd">People</h2>
+<div class="outline-text-2" id="text-orgfda23fd">
 <ul class="org-ul">
 <li>Students
 <ul class="org-ul">
@@ -142,37 +148,37 @@ Click <a href="https://calendar.google.com/calendar/u/1?cid=Y182NzhlNmJlMjFiYWUw
 </ul>
 </div>
 </div>
-<div id="outline-container-org518185a" class="outline-2">
-<h2 id="org518185a">Zulip Chat</h2>
-<div class="outline-text-2" id="text-org518185a">
+<div id="outline-container-org5580d79" class="outline-2">
+<h2 id="org5580d79">Zulip Chat</h2>
+<div class="outline-text-2" id="text-org5580d79">
 <p>
 Click <a href="https://bitsgoa-aac2026.zulipchat.com/join/sq5hvrtsrq35gxxw3vdqtvnf">here</a> to join the course Zulip chat or scan the QR code below.
 </p>
 
 
-<div id="orgd189a76" class="figure">
+<div id="org1218cdf" class="figure">
 <p><img src="img/zulip.png" alt="zulip.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org70730ba" class="outline-2">
-<h2 id="org70730ba">Course Webpage</h2>
-<div class="outline-text-2" id="text-org70730ba">
+<div id="outline-container-org5358479" class="outline-2">
+<h2 id="org5358479">Course Webpage</h2>
+<div class="outline-text-2" id="text-org5358479">
 <p>
 Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">here</a> to visit the course webpage or scan the QR code below.
 </p>
 
 
-<div id="orgb68f7e1" class="figure">
+<div id="org21b1728" class="figure">
 <p><img src="img/webpage.png" alt="webpage.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org305e696" class="outline-2">
-<h2 id="org305e696">References</h2>
-<div class="outline-text-2" id="text-org305e696">
+<div id="outline-container-orgad0e82a" class="outline-2">
+<h2 id="orgad0e82a">References</h2>
+<div class="outline-text-2" id="text-orgad0e82a">
 <ol class="org-ol">
 <li>[KT] Kleinberg, J., &amp; Tardos, E. (2006). <b>Algorithm Design.</b> Pearson/Addison-Wesley.</li>
 <li>[DPV] Dasgupta, S., Papadimitriou, C. H., &amp; Vazirani, U. V. (2006). <b>Algorithms.</b> McGraw-Hill.</li>
@@ -181,13 +187,13 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ol>
 </div>
 </div>
-<div id="outline-container-orgebd6d12" class="outline-2">
-<h2 id="orgebd6d12">A Tentative List of Topics</h2>
-<div class="outline-text-2" id="text-orgebd6d12">
+<div id="outline-container-org3295b41" class="outline-2">
+<h2 id="org3295b41">A Tentative List of Topics</h2>
+<div class="outline-text-2" id="text-org3295b41">
 </div>
-<div id="outline-container-org56e1ce7" class="outline-3">
-<h3 id="org56e1ce7">Preliminaries</h3>
-<div class="outline-text-3" id="text-org56e1ce7">
+<div id="outline-container-org9399c2f" class="outline-3">
+<h3 id="org9399c2f">Preliminaries</h3>
+<div class="outline-text-3" id="text-org9399c2f">
 <ul class="org-ul">
 <li>Motivation and Warmup</li>
 <li>Growth of Functions. Asymptotic Notations</li>
@@ -195,9 +201,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orgeae171d" class="outline-3">
-<h3 id="orgeae171d">Algorithmic Paradigms</h3>
-<div class="outline-text-3" id="text-orgeae171d">
+<div id="outline-container-org65d1118" class="outline-3">
+<h3 id="org65d1118">Algorithmic Paradigms</h3>
+<div class="outline-text-3" id="text-org65d1118">
 <ul class="org-ul">
 <li>Greedy Algorithms</li>
 <li>Divide and Conquer</li>
@@ -206,18 +212,18 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orga47aaa2" class="outline-3">
-<h3 id="orga47aaa2">Computational Complexity</h3>
-<div class="outline-text-3" id="text-orga47aaa2">
+<div id="outline-container-org734a359" class="outline-3">
+<h3 id="org734a359">Computational Complexity</h3>
+<div class="outline-text-3" id="text-org734a359">
 <ul class="org-ul">
 <li>Complexity Classes P, NP, PSPACE</li>
 <li>Reductions</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgaf44fe5" class="outline-3">
-<h3 id="orgaf44fe5">Advanced Topics</h3>
-<div class="outline-text-3" id="text-orgaf44fe5">
+<div id="outline-container-orgdcb5807" class="outline-3">
+<h3 id="orgdcb5807">Advanced Topics</h3>
+<div class="outline-text-3" id="text-orgdcb5807">
 <ul class="org-ul">
 <li>Approximation Algorithms</li>
 <li>Randomized Algorithms</li>
@@ -227,9 +233,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </div>
 </div>
 </div>
-<div id="outline-container-org0caa216" class="outline-2">
-<h2 id="org0caa216">Evaluation and Grading Policy</h2>
-<div class="outline-text-2" id="text-org0caa216">
+<div id="outline-container-org0730d24" class="outline-2">
+<h2 id="org0730d24">Evaluation and Grading Policy</h2>
+<div class="outline-text-2" id="text-org0730d24">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -257,9 +263,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </table>
 </div>
 </div>
-<div id="outline-container-org7d98512" class="outline-2">
-<h2 id="org7d98512">Continuous Evaluation Components</h2>
-<div class="outline-text-2" id="text-org7d98512">
+<div id="outline-container-org9cb1020" class="outline-2">
+<h2 id="org9cb1020">Continuous Evaluation Components</h2>
+<div class="outline-text-2" id="text-org9cb1020">
 <ul class="org-ul">
 <li>Problem Sets (4x)</li>
 <li>Paper Reading, Report Writing, Presenting</li>
@@ -267,65 +273,65 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orgcc0f674" class="outline-2">
-<h2 id="orgcc0f674">Office Hours</h2>
-<div class="outline-text-2" id="text-orgcc0f674">
+<div id="outline-container-org7218540" class="outline-2">
+<h2 id="org7218540">Office Hours</h2>
+<div class="outline-text-2" id="text-org7218540">
 <ul class="org-ul">
 <li>When: Fridays, 11:00 AM &ndash; 12:00 noon</li>
 <li>Where: D256</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgb0170a4" class="outline-2">
-<h2 id="orgb0170a4">Handout</h2>
-<div class="outline-text-2" id="text-orgb0170a4">
+<div id="outline-container-org1b53e5b" class="outline-2">
+<h2 id="org1b53e5b">Handout</h2>
+<div class="outline-text-2" id="text-org1b53e5b">
 <ul class="org-ul">
 <li><a href="docs/handout.pdf">pdf</a> (As submitted to the Instruction Office. Last updated on 14/08)</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org629a558" class="outline-2">
-<h2 id="org629a558">Lecture Schedule</h2>
-<div class="outline-text-2" id="text-org629a558">
+<div id="outline-container-org85cb470" class="outline-2">
+<h2 id="org85cb470">Lecture Schedule</h2>
+<div class="outline-text-2" id="text-org85cb470">
 </div>
-<div id="outline-container-org227864e" class="outline-4">
-<h4 id="org227864e">Lecture 0 (03/08)</h4>
-<div class="outline-text-4" id="text-org227864e">
+<div id="outline-container-orge24c863" class="outline-4">
+<h4 id="orge24c863">Lecture 0 (03/08)</h4>
+<div class="outline-text-4" id="text-orge24c863">
 <ul class="org-ul">
 <li>Administrivia, <a href="docs/lect-00-ppt.pdf">slides</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org57d750c" class="outline-4">
-<h4 id="org57d750c">Lecture 1 (05/08)</h4>
-<div class="outline-text-4" id="text-org57d750c">
+<div id="outline-container-org4ea4f4a" class="outline-4">
+<h4 id="org4ea4f4a">Lecture 1 (05/08)</h4>
+<div class="outline-text-4" id="text-org4ea4f4a">
 <ul class="org-ul">
 <li>Stable Matching, KT 1.1</li>
 <li>Scribe <a href="docs/scribe-lec01.pdf">pdf</a>, <a href="https://www.overleaf.com/read/fhfrmdxjwwmd#cde2d1">overleaf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgabaa5e5" class="outline-4">
-<h4 id="orgabaa5e5">Lecture 2 (07/08)</h4>
-<div class="outline-text-4" id="text-orgabaa5e5">
+<div id="outline-container-orgd99525f" class="outline-4">
+<h4 id="orgd99525f">Lecture 2 (07/08)</h4>
+<div class="outline-text-4" id="text-orgd99525f">
 <ul class="org-ul">
 <li>Asymptotic Notations, Review of Graph Theory Basics</li>
 <li>Scribe: Amoghavarsha, Sakshi <a href="docs/scribe-lec02.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org83eba9a" class="outline-4">
-<h4 id="org83eba9a">Lecture 3 (10/08)</h4>
-<div class="outline-text-4" id="text-org83eba9a">
+<div id="outline-container-org29beb9d" class="outline-4">
+<h4 id="org29beb9d">Lecture 3 (10/08)</h4>
+<div class="outline-text-4" id="text-org29beb9d">
 <ul class="org-ul">
 <li>Job Scheduling, KT 4.1</li>
 <li>Scribe: Antra, Siddhant <a href="docs/scribe-lec03.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgb6829e6" class="outline-4">
-<h4 id="orgb6829e6">Lecture 4 (12/08)</h4>
-<div class="outline-text-4" id="text-orgb6829e6">
+<div id="outline-container-orgeaeb127" class="outline-4">
+<h4 id="orgeaeb127">Lecture 4 (12/08)</h4>
+<div class="outline-text-4" id="text-orgeaeb127">
 <ul class="org-ul">
 <li>Minimum Spanning Trees, Prim-Jarník algorithm, Cut Property, KT 4.5</li>
 <li>[Non-eval HW] Prove the time complexity of the implementation using min-heaps.</li>
@@ -333,9 +339,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orgbecc18f" class="outline-4">
-<h4 id="orgbecc18f">Lecture 5 (14/08)</h4>
-<div class="outline-text-4" id="text-orgbecc18f">
+<div id="outline-container-org5a70fd8" class="outline-4">
+<h4 id="org5a70fd8">Lecture 5 (14/08)</h4>
+<div class="outline-text-4" id="text-org5a70fd8">
 <ul class="org-ul">
 <li>Single Source Shortest Path problem, Dijkstra's algorithm, KT 4.4</li>
 <li>[Non-eval HW] Prove the time complexity of the implementation using min-heaps.</li>
@@ -343,36 +349,36 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-org766ac32" class="outline-4">
-<h4 id="org766ac32">Lecture 6 (17/08)</h4>
-<div class="outline-text-4" id="text-org766ac32">
+<div id="outline-container-org8e6e705" class="outline-4">
+<h4 id="org8e6e705">Lecture 6 (17/08)</h4>
+<div class="outline-text-4" id="text-org8e6e705">
 <ul class="org-ul">
 <li>Huffman Codes, Time Complexity, KT 4.8</li>
 <li>Scribe: Prabal, Naisargi <a href="docs/temp/scribe-lec06.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgc66a487" class="outline-4">
-<h4 id="orgc66a487">Lecture 7 (19/08)</h4>
-<div class="outline-text-4" id="text-orgc66a487">
+<div id="outline-container-org488c3d3" class="outline-4">
+<h4 id="org488c3d3">Lecture 7 (19/08)</h4>
+<div class="outline-text-4" id="text-org488c3d3">
 <ul class="org-ul">
 <li>Huffman Codes, Proof of Correctness, KT 4.8</li>
 <li>Scribe: Vardan, Prajwal <a href="docs/temp/scribe-lec07.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org2888c9b" class="outline-4">
-<h4 id="org2888c9b">Lecture 8 (21/08)</h4>
-<div class="outline-text-4" id="text-org2888c9b">
+<div id="outline-container-orgf48cef5" class="outline-4">
+<h4 id="orgf48cef5">Lecture 8 (21/08)</h4>
+<div class="outline-text-4" id="text-orgf48cef5">
 <ul class="org-ul">
 <li>Finding the Closest Pair of Points in the Plane, KT 5.4</li>
 <li>Scribe: Saketh, Kalidas <a href="docs/temp/scribe-lec08.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgeb32a6b" class="outline-4">
-<h4 id="orgeb32a6b">Lecture 9 (24/08)</h4>
-<div class="outline-text-4" id="text-orgeb32a6b">
+<div id="outline-container-org093d4cf" class="outline-4">
+<h4 id="org093d4cf">Lecture 9 (24/08)</h4>
+<div class="outline-text-4" id="text-org093d4cf">
 <ul class="org-ul">
 <li>Maximum Independent Set of Rectangles - A Divide-and-Conquer Algorithm</li>
 <li>Reference: Agarwal, P. K., Van Kreveld, M., &amp; Suri, S. (1998). Label placement by maximum independent set in rectangles. Computational Geometry, 11(3-4), 209-218. Section 3 of the paper. 
@@ -381,18 +387,18 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-org9dddb94" class="outline-4">
-<h4 id="org9dddb94">Lecture 10 (31/08)</h4>
-<div class="outline-text-4" id="text-org9dddb94">
+<div id="outline-container-orgc4aef31" class="outline-4">
+<h4 id="orgc4aef31">Lecture 10 (31/08)</h4>
+<div class="outline-text-4" id="text-orgc4aef31">
 <ul class="org-ul">
 <li>Weighted Job (Interval) Scheduling, KT 6.1</li>
 <li>Scribe: Shubham Bhilare, Sarang Shastry <a href="docs/temp/scribe-lec10.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgd62fcb2" class="outline-4">
-<h4 id="orgd62fcb2">Lecture 11 (02/09)</h4>
-<div class="outline-text-4" id="text-orgd62fcb2">
+<div id="outline-container-org407590e" class="outline-4">
+<h4 id="org407590e">Lecture 11 (02/09)</h4>
+<div class="outline-text-4" id="text-org407590e">
 <ul class="org-ul">
 <li>Subset Sums and Knapsacks, KT 6.4</li>
 <li>[non-eval HW] Read about <a href="https://en.wikipedia.org/wiki/Pseudo-polynomial_time">Pseudo-polynomial time</a>.</li>
@@ -400,9 +406,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orgf90726f" class="outline-4">
-<h4 id="orgf90726f">Lecture 12 (07/09)</h4>
-<div class="outline-text-4" id="text-orgf90726f">
+<div id="outline-container-org6d32b2b" class="outline-4">
+<h4 id="org6d32b2b">Lecture 12 (07/09)</h4>
+<div class="outline-text-4" id="text-org6d32b2b">
 <ul class="org-ul">
 <li>Sequence Alignment, KT 6.6</li>
 <li>[non-eval] Read how this problem is related to the Shortest Path problem in the graph defined at the end of KT 6.6.</li>
@@ -410,108 +416,108 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orgbf7c54f" class="outline-4">
-<h4 id="orgbf7c54f">Lecture 13 (09/09)</h4>
-<div class="outline-text-4" id="text-orgbf7c54f">
+<div id="outline-container-orgbbdb39a" class="outline-4">
+<h4 id="orgbbdb39a">Lecture 13 (09/09)</h4>
+<div class="outline-text-4" id="text-orgbbdb39a">
 <ul class="org-ul">
 <li>Sequence Alignment, KT 6.6, 6.7</li>
 <li>Scribe: Harsha, Nidheesh <a href="docs/temp/scribe-lec13.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org7d04fcd" class="outline-4">
-<h4 id="org7d04fcd">Lecture 14 (11/09)</h4>
-<div class="outline-text-4" id="text-org7d04fcd">
+<div id="outline-container-org8379a45" class="outline-4">
+<h4 id="org8379a45">Lecture 14 (11/09)</h4>
+<div class="outline-text-4" id="text-org8379a45">
 <ul class="org-ul">
 <li>Sequence Alignment, KT 6.7</li>
 <li>Scribe: Mayank, Vikranth <a href="docs/temp/scribe-lec14.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org071a62b" class="outline-4">
-<h4 id="org071a62b">Lecture 15 (16/09)</h4>
-<div class="outline-text-4" id="text-org071a62b">
+<div id="outline-container-org1cea720" class="outline-4">
+<h4 id="org1cea720">Lecture 15 (16/09)</h4>
+<div class="outline-text-4" id="text-org1cea720">
 <ul class="org-ul">
 <li>Single Source Shortest Paths in Graphs, KT 6.8, 6.10</li>
 <li>Scribe: Shubham Bhilare, Abinaya <a href="docs/temp/scribe-lec15.pdf">pdf</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org9824978" class="outline-4">
-<h4 id="org9824978">Lecture 16 (18/09)</h4>
-<div class="outline-text-4" id="text-org9824978">
+<div id="outline-container-org707fa53" class="outline-4">
+<h4 id="org707fa53">Lecture 16 (18/09)</h4>
+<div class="outline-text-4" id="text-org707fa53">
 <ul class="org-ul">
 <li>Network Flows, Residual graphs, KT 7.1</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org393d879" class="outline-4">
-<h4 id="org393d879">Lecture 17 (21/09)</h4>
-<div class="outline-text-4" id="text-org393d879">
+<div id="outline-container-org6938632" class="outline-4">
+<h4 id="org6938632">Lecture 17 (21/09)</h4>
+<div class="outline-text-4" id="text-org6938632">
 <ul class="org-ul">
 <li>Network Flows, Ford-Fulkerson algorithm and its running time, KT 7.1</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgf91d9eb" class="outline-4">
-<h4 id="orgf91d9eb">Lecture 18 (23/09)</h4>
-<div class="outline-text-4" id="text-orgf91d9eb">
+<div id="outline-container-org44b5316" class="outline-4">
+<h4 id="org44b5316">Lecture 18 (23/09)</h4>
+<div class="outline-text-4" id="text-org44b5316">
 <ul class="org-ul">
 <li>Network Flows, Max-Flow Min-Cut theorem, Correctness of the Ford-Fulkerson algorithm, KT 7.2</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgb89b183" class="outline-4">
-<h4 id="orgb89b183">Lecture 19 (25/09)</h4>
-<div class="outline-text-4" id="text-orgb89b183">
+<div id="outline-container-org4ee2489" class="outline-4">
+<h4 id="org4ee2489">Lecture 19 (25/09)</h4>
+<div class="outline-text-4" id="text-org4ee2489">
 <ul class="org-ul">
 <li>Network Flows, The Bipartite Matching Problem, Hall's Matching Theorem, KT 7.5</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org4b6fc4a" class="outline-4">
-<h4 id="org4b6fc4a">Lecture 20 (28/09)</h4>
-<div class="outline-text-4" id="text-org4b6fc4a">
+<div id="outline-container-org375db61" class="outline-4">
+<h4 id="org375db61">Lecture 20 (28/09)</h4>
+<div class="outline-text-4" id="text-org375db61">
 <ul class="org-ul">
 <li>Network Flows, Edge-Disjoint Paths in Directed Graphs, Menger's Theorem, KT 7.6</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgbcd7a19" class="outline-4">
-<h4 id="orgbcd7a19">Lecture 21 (30/09)</h4>
-<div class="outline-text-4" id="text-orgbcd7a19">
+<div id="outline-container-orged2fb20" class="outline-4">
+<h4 id="orged2fb20">Lecture 21 (30/09)</h4>
+<div class="outline-text-4" id="text-orged2fb20">
 <ul class="org-ul">
 <li>Problem session</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgc014b7b" class="outline-4">
-<h4 id="orgc014b7b">Lecture 22 (12/10)</h4>
-<div class="outline-text-4" id="text-orgc014b7b">
+<div id="outline-container-org83294d3" class="outline-4">
+<h4 id="org83294d3">Lecture 22 (12/10)</h4>
+<div class="outline-text-4" id="text-org83294d3">
 <ul class="org-ul">
 <li>Computational Complexity, Polynomial-Time Reductions, KT 8.1</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org94283cf" class="outline-4">
-<h4 id="org94283cf">Lecture 23 (14/10)</h4>
-<div class="outline-text-4" id="text-org94283cf">
+<div id="outline-container-orgec63002" class="outline-4">
+<h4 id="orgec63002">Lecture 23 (14/10)</h4>
+<div class="outline-text-4" id="text-orgec63002">
 <ul class="org-ul">
 <li>Polynomial-Time Reductions, Independent Sets, Vertex Cover, Set Cover, KT 8.1</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgad18ae3" class="outline-4">
-<h4 id="orgad18ae3">Lecture 24 (16/10)</h4>
-<div class="outline-text-4" id="text-orgad18ae3">
+<div id="outline-container-orge98b9aa" class="outline-4">
+<h4 id="orge98b9aa">Lecture 24 (16/10)</h4>
+<div class="outline-text-4" id="text-orge98b9aa">
 <ul class="org-ul">
 <li>Polynomial-Time Reductions, 3-SAT, Efficient Solvers versus Efficient Certifiers, KT 8.2, 8.3.</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org92e292d" class="outline-4">
-<h4 id="org92e292d">Lecture 25 (19/10)</h4>
-<div class="outline-text-4" id="text-org92e292d">
+<div id="outline-container-orgfdad835" class="outline-4">
+<h4 id="orgfdad835">Lecture 25 (19/10)</h4>
+<div class="outline-text-4" id="text-orgfdad835">
 <ul class="org-ul">
 <li>Complexity Classes — P, NP. P is a subset of NP.</li>
 <li>NP-hardness, NP-completeness.</li>
@@ -520,34 +526,34 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-org5145930" class="outline-4">
-<h4 id="org5145930">Lecture 26 (21/10)</h4>
-<div class="outline-text-4" id="text-org5145930">
+<div id="outline-container-orga85d6d8" class="outline-4">
+<h4 id="orga85d6d8">Lecture 26 (21/10)</h4>
+<div class="outline-text-4" id="text-orga85d6d8">
 <ul class="org-ul">
 <li>Reducing Circuit Satisfiabilty to 3-SAT, KT 8.4</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org8238a5d" class="outline-4">
-<h4 id="org8238a5d">Lecture 27 (30/10)</h4>
-<div class="outline-text-4" id="text-org8238a5d">
+<div id="outline-container-orge7b7120" class="outline-4">
+<h4 id="orge7b7120">Lecture 27 (30/10)</h4>
+<div class="outline-text-4" id="text-orge7b7120">
 <ul class="org-ul">
 <li>Statement of Exponential Time Hypothesis, and the recent claim of OpenAI and Anthropic</li>
 <li>Linear Programming formulations of Minimum Vertex Cover, Minimum Set Cover</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org96855e3" class="outline-4">
-<h4 id="org96855e3">Lecture 28 (02/11)</h4>
-<div class="outline-text-4" id="text-org96855e3">
+<div id="outline-container-orga2aba0b" class="outline-4">
+<h4 id="orga2aba0b">Lecture 28 (02/11)</h4>
+<div class="outline-text-4" id="text-orga2aba0b">
 <ul class="org-ul">
 <li>Linear Programming formulations of Interval Scheduling problem and Minimum Piercing Set for Intervals</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org69d62d2" class="outline-4">
-<h4 id="org69d62d2">Lecture 29 (04/11)</h4>
-<div class="outline-text-4" id="text-org69d62d2">
+<div id="outline-container-org003e13b" class="outline-4">
+<h4 id="org003e13b">Lecture 29 (04/11)</h4>
+<div class="outline-text-4" id="text-org003e13b">
 <ul class="org-ul">
 <li>Maximization and minimization problems. The relation between ILP optimum and LP optimum</li>
 <li>Weak duality theorem and its proof</li>
@@ -558,9 +564,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-org29d70d1" class="outline-4">
-<h4 id="org29d70d1">Lecture 30 (06/11)</h4>
-<div class="outline-text-4" id="text-org29d70d1">
+<div id="outline-container-org0b52784" class="outline-4">
+<h4 id="org0b52784">Lecture 30 (06/11)</h4>
+<div class="outline-text-4" id="text-org0b52784">
 <ul class="org-ul">
 <li>A 2-approximation algorithm for the minimum vertex cover problem
 <ul class="org-ul">
@@ -570,9 +576,9 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-org4e4c09a" class="outline-4">
-<h4 id="org4e4c09a">Lecture 31 (11/11)</h4>
-<div class="outline-text-4" id="text-org4e4c09a">
+<div id="outline-container-org8f44af3" class="outline-4">
+<h4 id="org8f44af3">Lecture 31 (11/11)</h4>
+<div class="outline-text-4" id="text-org8f44af3">
 <ul class="org-ul">
 <li>A 2-approximation algorithm for the weighted minimum vertex cover problem</li>
 <li>Lower bound of the integrality gap realized by complete graphs</li>
@@ -580,39 +586,123 @@ Click <a href="https://aniket-basu-roy.github.io/teaching/2026/aac/aac.html">her
 </ul>
 </div>
 </div>
-<div id="outline-container-orgae8be97" class="outline-4">
-<h4 id="orgae8be97">Lecture 32 (13/11)</h4>
-<div class="outline-text-4" id="text-orgae8be97">
+<div id="outline-container-org411b6d3" class="outline-4">
+<h4 id="org411b6d3">Lecture 32 (13/11)</h4>
+<div class="outline-text-4" id="text-org411b6d3">
 <ul class="org-ul">
 <li>An O(log n)-approximation algorithm for the weighted set cover problem. KT 11.3</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org7a33267" class="outline-4">
-<h4 id="org7a33267">Lecture 33 (16/11)</h4>
-<div class="outline-text-4" id="text-org7a33267">
-</div>
+<div id="outline-container-orgf12621f" class="outline-4">
+<h4 id="orgf12621f">Lecture 33 (16/11)</h4>
+<div class="outline-text-4" id="text-orgf12621f">
 <ul class="org-ul">
-<li><a id="orga6347c4"></a>Kruskal's algorithm and the Union-Find data structure, KT 4.5–4.6<br />
-<div class="outline-text-5" id="text-orga6347c4">
+<li>Kruskal's algorithm and the Union-Find data structure (KT 4.5–4.6)
 <ul class="org-ul">
 <li>presented by Kalidas Jayakumar and Amoghavarsha</li>
-</ul>
-</div>
-</li>
-<li><a id="orgefdcb45"></a>Bipartite matching in O(m sqrt(n)) time (Hopcroft-Karp) (J. E. Hopcroft, R. M. Karp. An n<sup>5/2</sup> algorithm for maximum matchings in bipartite graphs. SIAM J. Comput. 2(4), 1973)<br />
-<div class="outline-text-5" id="text-orgefdcb45">
+</ul></li>
+<li>Bipartite matching in O(m sqrt(n)) time (Hopcroft-Karp) (J. E. Hopcroft, R. M. Karp. An n<sup>5/2</sup> algorithm for maximum matchings in bipartite graphs. SIAM J. Comput. 2(4), 1973)
 <ul class="org-ul">
 <li>presented by Viswanadha Bhanu Sriharsha and Aman Pathak</li>
+</ul></li>
 </ul>
 </div>
-</li>
+</div>
+<div id="outline-container-org2613572" class="outline-4">
+<h4 id="org2613572">Lecture 34 (18/11)</h4>
+<div class="outline-text-4" id="text-org2613572">
+<ul class="org-ul">
+<li>Baseball elimination, KT 7.12
+<ul class="org-ul">
+<li>presented by Prajwal Cheela and Siddhant Profulla Datta</li>
+</ul></li>
+<li>An approximation scheme for knapsack, KT 11.8
+<ul class="org-ul">
+<li>presented by Niranjan Suryakant Mane and Yash Kamlesh Chitroda</li>
+</ul></li>
 </ul>
+</div>
+</div>
+<div id="outline-container-org125b84f" class="outline-4">
+<h4 id="org125b84f">Lecture 35 (20/11)</h4>
+<div class="outline-text-4" id="text-org125b84f">
+<ul class="org-ul">
+<li>Counting inversions and Karatsuba's integer multiplication, KT 5.3, 5.5
+<ul class="org-ul">
+<li>presented by Sakshi and Bhatt Naisargi Vijaybhai</li>
+</ul></li>
+<li>Center selection, KT 11.2
+<ul class="org-ul">
+<li>presented by Gandharva Dattaprasad Thite and Vardan Sharma</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org3470c9c" class="outline-4">
+<h4 id="org3470c9c">Lecture 36 (20/11)</h4>
+<div class="outline-text-4" id="text-org3470c9c">
+<ul class="org-ul">
+<li>Project selection, KT 7.11
+<ul class="org-ul">
+<li>presented by Abinaya S and Shubham Ananda Bhilare</li>
+</ul></li>
+<li>3-Coloring is NP-complete, KT 8.7
+<ul class="org-ul">
+<li>presented by Abhinav Satsangi and Sarang Shastry</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgc69c1ba" class="outline-4">
+<h4 id="orgc69c1ba">Lecture 37 (23/11)</h4>
+<div class="outline-text-4" id="text-orgc69c1ba">
+<ul class="org-ul">
+<li>Optimal caching: Belady's farthest-in-future rule, KT 4.3
+<ul class="org-ul">
+<li>presented by Vankadara Nidheesh Kumar and Nitish Katteboyina</li>
+</ul></li>
+<li>Hashing: universal hash functions and dictionaries, KT 13.6
+<ul class="org-ul">
+<li>presented by Sai Jagdish Kadam and Antra Gupta</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb096dd6" class="outline-4">
+<h4 id="orgb096dd6">Lecture 38 (25/11)</h4>
+<div class="outline-text-4" id="text-orgb096dd6">
+<ul class="org-ul">
+<li>The Cook-Levin theorem: a proof, S. A. Cook. The complexity of theorem-proving procedures. STOC 1971
+<ul class="org-ul">
+<li>presented by Prabal Arvind Birajdar and Kunta Vikranth Reddy</li>
+</ul></li>
+<li>A randomized linear-time algorithm for the closest pair of points, KT 13.7
+<ul class="org-ul">
+<li>presented by Shete Sumedh Satish and Bhaskar Verma</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgf656e7b" class="outline-4">
+<h4 id="orgf656e7b">Lecture 39 (27/11)</h4>
+<div class="outline-text-4" id="text-orgf656e7b">
+<ul class="org-ul">
+<li>Image segmentation via minimum cuts, KT 7.10
+<ul class="org-ul">
+<li>presented by Saketh Sridharan and Mayank Singh Bisht</li>
+</ul></li>
+<li>Negative cycles and distance-vector routing protocols, KT 6.9–6.10
+<ul class="org-ul">
+<li>presented by Sahil and Dhruv Rakeshbhai Patel</li>
+</ul></li>
+</ul>
+</div>
 </div>
 </div>
 </div>
 <div id="postamble" class="status">
-<p class="date">Created: 2026-11-16 Mon 13:01</p>
+<p class="date">Created: 2026-11-27 Fri 13:09</p>
 <p class="creator"><a href="https://www.gnu.org/software/emacs/">Emacs</a> 31.1 (<a href="https://orgmode.org">Org</a> mode 9.8.7)</p>
 </div>
 </body>
